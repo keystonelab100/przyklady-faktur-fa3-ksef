@@ -1,6 +1,6 @@
 # Przykładowe faktury FA(3) do KSeF dla małych firm
 
-Cztery gotowe pliki XML faktur w strukturze FA(3), każdy **przyjęty przez testowe środowisko KSeF Ministerstwa Finansów** (api-test.ksef.mf.gov.pl, grudzień 2026) i zgodny ze schematem XSD FA(3) z crd.gov.pl. Dane są zmyślone (NIP-y testowe z poprawną sumę kontrolną).
+Cztery gotowe pliki XML faktur w strukturze FA(3), każdy **przyjęty przez testowe środowisko KSeF Ministerstwa Finansów** (api-test.ksef.mf.gov.pl, grudzień 2026) i zgodny ze schematem XSD FA(3) z crd.gov.pl. Dane są zmyślone (NIP-y testowe z poprawną sumą kontrolną).
 
 Do czego się przydają:
 - zobaczysz, jak wygląda prawdziwy plik FA(3) dla typowej sytuacji jednoosobowej firmy,
